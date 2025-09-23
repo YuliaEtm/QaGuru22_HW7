@@ -1,0 +1,8 @@
+"id,""name"",""state"",""date_create"",""date_modified"",""cut_files_type"""
+80000000,testdata02-00000-25.saw,DOWNLOADED,now(),,1
+80000001,testdata02-00001-25.saw,DOWNLOADED,now(),,1
+80000002,testdata02-00002-25.saw,DOWNLOADED,now(),,1
+80000003,testdata02-00003-25.saw,DOWNLOADED,now(),,1
+80000004,testdata02-00004-25.saw,DOWNLOADED,now(),,1
+80000005,testdata02-00005-25.saw,DOWNLOADED,now(),,1
+80000006,testdata02-00006-25.saw,DOWNLOADED,now(),,1
